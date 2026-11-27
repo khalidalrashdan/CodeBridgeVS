@@ -1,0 +1,47 @@
+:root{--primary:#2563eb;--secondary:#7c3aed;--accent:#22c55e;--background1:#dbeafe;--background2:#eef2ff;--background3:#f0fdf4;--card:#fff;--lesson:#f8fafc}
+*{box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:linear-gradient(135deg,var(--background1),var(--background2),var(--background3));margin:0;padding:0;color:#222;transition:.5s}
+.container{width:80%;max-width:950px;margin:40px auto;background:var(--card);padding:35px;border-radius:20px;box-shadow:0 8px 25px rgba(0,0,0,.15)}
+.container.learn-container{width:min(1440px,calc(100% - 40px));max-width:none;margin:20px auto;padding:clamp(18px,3vw,36px);border-radius:14px}
+.container.parent-container,.container.parent-login-container{width:100%;max-width:none;margin:0;padding:0;border-radius:0;box-shadow:none;background:transparent}
+.container.commercial-container{width:100%;max-width:none;margin:0;padding:0;border-radius:0;box-shadow:none;background:transparent}
+.container.demo-container{width:100%;max-width:none;margin:0;padding:0;border-radius:0;box-shadow:none;background:#f5f6fa}
+.app-status,.app-error{width:min(760px,calc(100% - 32px));margin:40px auto;padding:14px 16px;border-radius:8px;background:#fff;color:#26354c;text-align:center}
+.app-error{border:1px solid #f0b8b8;color:#a22323}
+h1{color:var(--primary);text-align:center;font-size:42px;margin-bottom:5px}
+.main-title{text-align:center;color:var(--secondary)}
+.welcome{text-align:center;padding:25px;background:rgba(255,255,255,.9);border-radius:15px}
+.lesson{margin-top:30px;padding:25px;border-left:6px solid var(--primary);background-color:var(--lesson);border-radius:12px;transition:.3s}
+.lesson:hover{transform:translateY(-2px)}
+.lesson h2{color:var(--primary)}
+h3{color:#333}
+pre,pre code{background-color:#111827!important;color:#fff!important;-webkit-text-fill-color:#fff!important;padding:18px;border-radius:10px;overflow-x:auto;font-size:15px;border:2px solid #374151;font-family:"Courier New",monospace}
+pre code{padding:0;border:none}
+textarea{width:100%;min-height:130px;padding:15px;margin-top:10px;background-color:#000!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border:2px solid var(--primary);border-radius:10px;font-family:"Courier New",monospace;font-size:16px;resize:vertical;outline:none;caret-color:#fff}
+textarea::placeholder,input[type=text]::placeholder{color:#9ca3af!important;-webkit-text-fill-color:#9ca3af!important}
+textarea:focus{border-color:var(--accent);box-shadow:0 0 10px rgba(34,197,94,.4)}
+input[type=text]{padding:12px;width:260px;background-color:#000!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border:2px solid var(--primary);border-radius:8px;font-size:16px;outline:none;caret-color:#fff}
+button{background:linear-gradient(135deg,var(--primary),var(--secondary));color:#fff;border:none;padding:13px 22px;margin-top:12px;border-radius:8px;cursor:pointer;font-size:16px;font-weight:700;transition:.3s}
+button:hover{transform:translateY(-2px);box-shadow:0 5px 12px rgba(37,99,235,.3)}
+.game-panel{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:25px 0}
+.stat{background:linear-gradient(135deg,var(--primary),var(--secondary));color:#fff;padding:15px;border-radius:12px;text-align:center}
+.stat-icon{font-size:25px}
+.stat-number{font-size:24px;font-weight:700;margin-top:5px}
+.stat-label{font-size:13px;opacity:.9}
+.xp-container{margin:20px 0;text-align:left}
+.xp-bar{height:18px;background:#e5e7eb;border-radius:20px;overflow:hidden;margin-top:8px}
+.xp-fill{height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--primary));border-radius:20px;transition:width .5s}
+.badge-container{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:20px}
+.badge{padding:10px 15px;background:#e5e7eb;border-radius:20px;color:#6b7280;font-size:14px;font-weight:700}
+.badge.unlocked{background:linear-gradient(135deg,#fbbf24,#f97316);color:#fff;animation:badgePop .5s}
+@keyframes badgePop{0%{transform:scale(.5)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
+.feedback{margin-top:12px;font-weight:700}
+.correct{color:#16a34a}
+.incorrect{color:#dc2626}
+.complete{text-align:center;margin-top:40px;padding:30px;border-radius:15px;border:2px solid var(--primary);background:linear-gradient(135deg,var(--background1),var(--background2));color:#222}
+.complete-icon{font-size:65px}
+.celebration{font-size:28px;font-weight:700}
+hr{margin:40px 0;border:none;border-top:2px dashed #cbd5e1}
+ul{line-height:1.8}
+strong{color:#1e40af}
+@media(max-width:700px){.container{width:95%;padding:20px}.game-panel{grid-template-columns:repeat(2,1fr)}}

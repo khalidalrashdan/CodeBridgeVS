@@ -1,0 +1,272 @@
+.container.parent-login-container {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+.parent-signin {
+  --parent-auth-ink: #20233e;
+  --parent-auth-muted: #7a8199;
+  --parent-auth-accent: #6558d9;
+  display: grid;
+  min-height: 100vh;
+  grid-template-columns: minmax(320px, .9fr) 1.1fr;
+  background: #fff;
+  color: var(--parent-auth-ink);
+  font-family: Inter, "Segoe UI", system-ui, sans-serif;
+  text-align: left;
+}
+
+.parent-signin * {
+  box-sizing: border-box;
+}
+
+.parent-signin-panel {
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(30px, 5vw, 64px);
+  background:
+    radial-gradient(ellipse at 85% 20%, #ffffff20, transparent 40%),
+    linear-gradient(145deg, #302b68, #5145a6 60%, #7468d7);
+  color: #fff;
+}
+
+.parent-signin-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 17px;
+  font-weight: 750;
+  letter-spacing: -.02em;
+}
+
+.parent-signin-mark {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 1px solid #ffffff60;
+  border-radius: 11px;
+  background: #ffffff20;
+  font-size: 16px;
+}
+
+.parent-signin-content {
+  max-width: 470px;
+  padding: 48px 0;
+}
+
+.parent-signin-kicker {
+  margin: 0 0 11px;
+  color: #8b80f1;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+
+.parent-signin-panel .parent-signin-kicker {
+  color: #d1ccff;
+}
+
+.parent-signin-content h1 {
+  margin: 0;
+  color: #fff;
+  text-align: left;
+  font-size: clamp(33px, 4.2vw, 53px);
+  font-weight: 750;
+  letter-spacing: -.045em;
+  line-height: 1.08;
+}
+
+.parent-signin-description {
+  max-width: 390px;
+  margin: 18px 0 0;
+  color: #e0def4;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.parent-signin-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin-top: 29px;
+  padding: 11px 14px;
+  border: 1px solid #ffffff35;
+  border-radius: 9px;
+  background: #ffffff12;
+  color: #f3f1ff;
+  font-size: 12px;
+}
+
+.parent-signin-note span:first-child {
+  color: #ffe59c;
+  font-size: 17px;
+}
+
+.parent-signin-copyright {
+  margin: 0;
+  color: #d0cdee;
+  font-size: 11px;
+}
+
+.parent-signin-main {
+  display: grid;
+  place-items: center;
+  padding: 36px 22px;
+}
+
+.parent-signin-card {
+  width: min(100%, 410px);
+}
+
+.parent-signin-lock {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  place-items: center;
+  margin-bottom: 26px;
+  border-radius: 13px;
+  background: #f0efff;
+  color: var(--parent-auth-accent);
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.parent-signin-card h2 {
+  margin: 0;
+  color: var(--parent-auth-ink);
+  font-size: 29px;
+  font-weight: 750;
+  letter-spacing: -.035em;
+}
+
+.parent-signin-subtitle {
+  margin: 8px 0 28px;
+  color: var(--parent-auth-muted);
+  font-size: 14px;
+}
+
+.parent-signin-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.parent-signin-card label {
+  margin: 0 0 7px;
+  color: #383d55;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.parent-signin-card input {
+  width: 100%;
+  height: 46px;
+  margin: 0 0 19px;
+  padding: 0 13px;
+  border: 1px solid #dfe2eb;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--parent-auth-ink);
+  font: inherit;
+  font-size: 13px;
+}
+
+.parent-signin-card input::placeholder {
+  color: #a5a9b8;
+}
+
+.parent-signin-card input:focus-visible,
+.parent-signin-card button:focus-visible {
+  outline: 3px solid #6558d955;
+  outline-offset: 2px;
+}
+
+.parent-signin-card input[aria-invalid="true"] {
+  border-color: #c03946;
+}
+
+.parent-signin-submit {
+  width: 100%;
+  min-height: 47px;
+  margin: 5px 0 0;
+  border: 0;
+  border-radius: 8px;
+  background: var(--parent-auth-accent);
+  color: #fff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.parent-signin-submit:hover {
+  background: #5447c4;
+  box-shadow: 0 7px 17px #6558d933;
+}
+
+.parent-signin-error {
+  margin: -7px 0 12px;
+  color: #b42332;
+  font-size: 12px;
+}
+
+.parent-signin-return {
+  margin: 21px 0 0;
+  color: var(--parent-auth-muted);
+  text-align: center;
+  font-size: 12px;
+}
+
+.parent-signin-return button {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--parent-auth-accent);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.parent-signin-return button:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 760px) {
+  .parent-signin {
+    grid-template-columns: 1fr;
+  }
+
+  .parent-signin-panel {
+    min-height: 280px;
+    padding: 25px;
+  }
+
+  .parent-signin-content {
+    padding: 35px 0 22px;
+  }
+
+  .parent-signin-content h1 {
+    max-width: 16ch;
+    font-size: 34px;
+  }
+
+  .parent-signin-description,
+  .parent-signin-note,
+  .parent-signin-copyright {
+    display: none;
+  }
+
+  .parent-signin-main {
+    padding: 38px 22px 50px;
+  }
+}

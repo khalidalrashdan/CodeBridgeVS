@@ -1,0 +1,47 @@
+.teacher-container{width:100%;max-width:none;margin:0;padding:0;border-radius:0;box-shadow:none;background:transparent}
+.teacher-dashboard{--teacher-ink:#17243a;--teacher-muted:#68758b;--teacher-border:#dce3ec;--teacher-paper:#fff;--teacher-bg:#f2f5f8;min-height:100vh;padding:clamp(20px,4vw,48px);background:var(--teacher-bg);color:var(--teacher-ink);font-family:"Aptos","Segoe UI",sans-serif;text-align:left}
+.teacher-dashboard *{box-sizing:border-box}
+.teacher-dashboard h1,.teacher-dashboard h2,.teacher-dashboard h3{color:var(--teacher-ink)}
+.teacher-header{max-width:1100px;margin:0 auto 24px;display:flex;justify-content:space-between;align-items:flex-start;gap:20px;padding-bottom:22px;border-bottom:1px solid var(--teacher-border)}
+.teacher-eyebrow{margin:0 0 6px;color:#5b54b7;font-size:.72rem;font-weight:800;letter-spacing:.1em}
+.teacher-header h1{margin:0;text-align:left;font-size:clamp(1.65rem,3vw,2.2rem)}
+.teacher-subtitle{margin:8px 0 0;color:var(--teacher-muted);font-size:.94rem}
+.teacher-header-actions{display:flex;align-items:center;gap:12px;color:var(--teacher-muted);font-size:.9rem}
+.teacher-header-actions button,.teacher-invite-actions button{margin:0;padding:10px 14px;border-radius:7px;background:#253e50;color:#fff;font-size:.86rem}
+.teacher-invite,.teacher-stat-grid,.teacher-roster{max-width:1100px;margin:0 auto 18px}
+.teacher-invite{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px;background:var(--teacher-paper);border:1px solid var(--teacher-border);border-radius:10px}
+.teacher-invite h2,.teacher-roster-heading h2{margin:0;font-size:1.2rem}
+.teacher-invite p:not(.teacher-eyebrow):not(.teacher-error){max-width:620px;margin:7px 0 0;color:var(--teacher-muted);font-size:.9rem;line-height:1.55}
+.teacher-invite-actions{display:flex;align-items:center;justify-content:flex-end;gap:9px;flex-wrap:wrap}
+.teacher-code{padding:9px 12px;border:1px dashed #5b54b7;border-radius:7px;color:var(--teacher-ink);font-family:monospace;font-size:1.05rem;letter-spacing:.12em}
+.teacher-stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.teacher-stat-grid article{display:flex;flex-direction:column;gap:5px;padding:17px 19px;background:var(--teacher-paper);border:1px solid var(--teacher-border);border-radius:9px}
+.teacher-stat-grid article span,.teacher-student-xp span{color:var(--teacher-muted);font-size:.82rem}
+.teacher-stat-grid article strong{color:var(--teacher-ink);font-size:1.6rem}
+.teacher-roster{padding:22px;background:var(--teacher-paper);border:1px solid var(--teacher-border);border-radius:10px}
+.teacher-roster-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+.teacher-roster-heading>span{color:var(--teacher-muted);font-size:.86rem}
+.teacher-student-list{display:grid;gap:12px}
+.teacher-student-card{padding:17px;border:1px solid var(--teacher-border);border-radius:8px}
+.teacher-student-card>header{display:flex;align-items:center;gap:11px}
+.teacher-avatar{width:40px;height:40px;flex:0 0 40px;display:grid;place-items:center;border-radius:50%;background:#eceafd;color:#5148a8;font-weight:800}
+.teacher-student-name{min-width:0}
+.teacher-student-name h3{margin:0;font-size:1rem}
+.teacher-student-name span{color:var(--teacher-muted);font-size:.8rem}
+.teacher-student-xp{display:flex;flex-direction:column;align-items:flex-end;gap:3px;margin-left:auto}
+.teacher-student-xp strong{color:var(--teacher-ink);font-size:.88rem}
+.teacher-progress{margin-top:16px}
+.teacher-progress>div:first-child{display:flex;justify-content:space-between;gap:12px;color:var(--teacher-muted);font-size:.8rem}
+.teacher-progress>div:first-child strong{color:var(--teacher-ink)}
+.teacher-progress-track{height:8px;margin-top:8px;overflow:hidden;border-radius:10px;background:#e9edf3}
+.teacher-progress-track span{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#6b63d8,#36a987)}
+.teacher-course-list{display:grid;gap:8px;margin:15px 0 0;padding:13px 0 0;border-top:1px solid var(--teacher-border);list-style:none}
+.teacher-course-list li{display:flex;align-items:center;gap:8px;font-size:.84rem}
+.teacher-course-list li>span:last-child{margin-left:auto;color:var(--teacher-muted);font-size:.8rem}
+.teacher-course-dot{width:9px;height:9px;border-radius:50%}
+.teacher-no-courses{margin:14px 0 0;color:var(--teacher-muted);font-size:.84rem}
+.teacher-empty{padding:26px 12px;text-align:center;color:var(--teacher-muted)}
+.teacher-empty h3{margin:0 0 6px}
+.teacher-empty p{margin:0;line-height:1.5}
+.teacher-error{margin:10px 0;color:#a22323;font-size:.86rem}
+@media(max-width:650px){.teacher-header,.teacher-invite{align-items:stretch;flex-direction:column}.teacher-header-actions{justify-content:space-between}.teacher-invite-actions{justify-content:flex-start}.teacher-stat-grid{grid-template-columns:1fr}.teacher-progress>div:first-child{align-items:flex-start;flex-direction:column;gap:3px}}
