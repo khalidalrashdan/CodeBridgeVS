@@ -9,7 +9,6 @@ const css = `
 .auth-side{background:var(--ink);color:#eef2f8;padding:56px;display:flex;flex-direction:column;justify-content:space-between}
 .auth-side h1{font-size:2.6rem;line-height:1.1;font-weight:600;letter-spacing:-.02em;max-width:14ch;margin:0}
 .auth-side p{color:#a9b6cc;max-width:36ch;line-height:1.6;margin:16px 0 0}
-.auth-logo{font-weight:600;font-size:1.1rem}
 .auth-main{display:flex;align-items:center;justify-content:center;padding:32px}
 .auth-card{width:100%;max-width:400px}
 .auth-tabs{display:flex;border-bottom:1px solid var(--line);margin-bottom:28px}
@@ -133,7 +132,6 @@ export default function Auth() {
     <div className="auth">
       <style>{css}</style>
       <aside className="auth-side">
-        <div className="auth-logo">Yourapp</div>
         <div>
           <h1>Pick up where you left off.</h1>
           <p>Log in to see your projects, or create an account to start your first one.</p>
